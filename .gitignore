@@ -1,0 +1,7 @@
+training.1600000.processed.noemoticon.csv
+trainingandtestdata.zip
+testdata.manual.2009.06.14.csv
+nltk_data/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
