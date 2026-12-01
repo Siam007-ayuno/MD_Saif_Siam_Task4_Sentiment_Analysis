@@ -1,0 +1,72 @@
+{
+  "nb_acc": "0.7479",
+  "nb_pre": "0.7479",
+  "nb_rec": "0.7479",
+  "nb_f1": "0.7479",
+  "lr_acc": "0.7624",
+  "lr_pre": "0.7627",
+  "lr_rec": "0.7624",
+  "lr_f1": "0.7623",
+  "nb_cm": [
+    7477,
+    2478,
+    2538,
+    7403
+  ],
+  "lr_cm": [
+    7412,
+    2543,
+    2185,
+    7756
+  ],
+  "pos_words": [
+    "good",
+    "day",
+    "love",
+    "quot",
+    "like",
+    "get",
+    "lol",
+    "time",
+    "thanks",
+    "got"
+  ],
+  "neg_words": [
+    "day",
+    "get",
+    "work",
+    "go",
+    "like",
+    "got",
+    "today",
+    "want",
+    "miss",
+    "back"
+  ],
+  "test_size": "19,896",
+  "better": "Logistic Regression",
+  "pos_top10": [
+    "good (3,787)",
+    "day (3,427)",
+    "love (3,056)",
+    "quot (2,786)",
+    "like (2,460)",
+    "get (2,316)",
+    "lol (2,314)",
+    "time (2,179)",
+    "thanks (2,167)",
+    "got (2,070)"
+  ],
+  "neg_top10": [
+    "day (3,231)",
+    "get (3,063)",
+    "work (3,006)",
+    "go (2,942)",
+    "like (2,616)",
+    "got (2,383)",
+    "today (2,366)",
+    "want (2,192)",
+    "miss (2,037)",
+    "back (2,007)"
+  ]
+}
